@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sugarcane Disease Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Sugarcane Disease Detection</h1>
+
+    <input type="file" id="imageInput" accept="image/*">
+
+    <button type="button" onclick="uploadImage()">
+      Detect Disease
+    </button>
+
+    <div class="preview-box">
+      <img id="preview">
+    </div>
+
+    <div id="loader">Detecting...</div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
